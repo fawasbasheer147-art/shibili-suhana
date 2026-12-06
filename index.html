@@ -1,0 +1,235 @@
+<html lang="en" style="--ivory: #F1E3CE; --plum: #3A070C; --lavender: #6F0B17; --mauve: #A51520; --lilac: #D0B294; --champagne: #C9A35F;"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Mohammed Shibili &amp; Suhana Nasrin — Marriage Invitation</title>
+    <meta name="description" content="You are warmly invited to celebrate the marriage of Mohammed Shibili and Suhana Nasrin.">
+
+    <!-- =================================================================== -->
+    <!-- SOCIAL SHARING / PREVIEW META TAGS (WhatsApp, Instagram, etc.)     -->
+    <!-- STEP: REPLACE 'https://your-domain.vercel.app' WITH YOUR ACTUAL    -->
+    <!-- VERCEL URL ONCE DEPLOYED (Keep '/assets/cover.png' at the end)     -->
+    <!-- =================================================================== -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mohammed Shibili &amp; Suhana Nasrin — Marriage Invitation">
+    <meta property="og:description" content="You are warmly invited to celebrate the marriage of Mohammed Shibili and Suhana Nasrin.">
+    <!-- REPLACE THIS WITH YOUR DEPLOYED VERCEL URL: -->
+    <meta property="og:url" content="https://shibili-suhana.vercel.app/">
+    <!-- REPLACE THE DOMAIN PART WITH YOUR DEPLOYED VERCEL URL: -->
+    <meta property="og:image" content="https://shibili-suhana.vercel.app/assets/cover.png">
+    <meta property="og:image:secure_url" content="https://shibili-suhana.vercel.app/assets/cover.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="736">
+    <meta property="og:image:height" content="511">
+    <meta property="og:image:alt" content="Mohammed Shibili &amp; Suhana Nasrin Wedding Invitation Cover">
+
+    <!-- Twitter / X preview tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mohammed Shibili &amp; Suhana Nasrin — Marriage Invitation">
+    <meta name="twitter:description" content="You are warmly invited to celebrate the marriage of Mohammed Shibili and Suhana Nasrin.">
+    <meta name="twitter:image" content="https://shibili-suhana.vercel.app/assets/cover.png">
+    <!-- =================================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+
+    <!-- Edit client details in config.js. Keep config.js before app.js. -->
+    <script src="./assets/js/config.js" defer=""></script>
+    <script src="./assets/js/app.js" defer=""></script></head>
+
+  <body class="intro-locked">
+    <main id="invitation">
+      <audio id="backgroundMusic" loop preload="auto" src="./assets/music.mp3"></audio>
+
+      <button id="musicToggle" class="music-toggle" type="button" aria-label="Play background music">
+        <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span id="musicLabel">Music</span>
+      </button>
+
+      <!-- Opening / hero -->
+      <section id="hero" class="hero is-closed" role="button" aria-label="Open invitation" tabindex="0">
+        <video id="introVideo" class="hero-video" muted="" playsinline="" preload="auto">
+          <source id="introVideoSource" type="video/mp4" src="./assets/intro-placeholder.mp4">
+        </video>
+
+        <div class="hero-veil"></div>
+
+        <div id="openingMark" class="opening-mark" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="bismillah" lang="ar" data-bind="copy.bismillah">﷽</p>
+          <p class="translation" data-bind="copy.bismillahTranslation"></p>
+
+          <div class="hero-divider"><span>✦</span></div>
+          <p class="hero-welcome" data-bind="copy.welcomeLine">We request the honour of your
+presence at the marriage of</p>
+
+          <div class="couple-names">
+            <div>
+              <h1 id="groomName"><span>Mohammed</span> Shibili</h1>
+              <p data-bind="couple.groom.relation">Son of</p>
+              <small data-bind="couple.groom.parents">Mohammed Sharif T &amp; Shyni N</small>
+              <span class="family-sibling">Brother: <em data-bind="couple.groom.siblings">Shinun Ahammed</em></span>
+            </div>
+
+            <span class="name-ampersand">&amp;</span>
+
+            <div>
+              <h1 id="brideName"><span>Suhana</span> Nasrin</h1>
+              <p data-bind="couple.bride.relation">Daughter of</p>
+              <small data-bind="couple.bride.parents">Sajina T &amp; Ibrahim T</small>
+            </div>
+          </div>
+
+          <p class="hero-invitation" data-bind="copy.invitation"></p>
+          <p class="hero-closing" data-bind="copy.heroClosing">as they begin their forever in
+faith and love.</p>
+
+          <a class="scroll-cue" href="#welcome">
+            <span>Scroll</span>
+            <i aria-hidden="true"></i>
+          </a>
+        </div>
+      </section>
+      
+      <div class="floral-divider" aria-hidden="true">
+  <img src="./assets/floral-divider.webp" alt="">
+</div>
+
+      <!-- Welcome -->
+      <section id="welcome" class="welcome-section section-pad">
+        <div class="section-shell welcome-shell">
+          <div class="welcome-copy reveal is-visible">
+            <h2 data-bind="copy.welcomeTitle">A Blessed Beginning</h2>
+            <p data-bind="copy.welcomeBody">With hearts full of gratitude, we warmly invite you to join us as we celebrate this beautiful beginning with the love, prayers, and blessings of our families.</p>
+            <div id="welcomeSignature" class="signature">Shibili <span>&amp;</span>  Suhana</div>
+          </div>
+        </div>
+      </section>
+<div class="floral-divider" aria-hidden="true">
+  <img src="./assets/floral-divider.webp" alt="">
+</div>
+      <!-- Scratch-to-reveal date -->
+      <section id="date" class="scratch-section section-pad">
+        <div class="section-shell">
+          <header class="section-heading reveal is-visible">
+            <span class="eyebrow">A date to hold close</span>
+            <h2 id="scratchHeading">Scratch to Reveal</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+
+<div class="scratch-frame-shell reveal is-visible">
+  <img src="./assets/scratch-frame.webp" alt="" class="scratch-frame-overlay" aria-hidden="true">
+
+  <div id="scratchCard" class="scratch-wrap">
+    <div class="date-reveal" aria-live="polite">
+      <span class="date-kicker">You’re Invited!</span>
+      <strong class="date-main" data-bind="wedding.date">January 3, 2027</strong>
+<div class="date-day">
+  <span data-bind="wedding.day">Sunday</span>
+  <a aria-hidden="true">⬩</a>
+  
+</div>
+    </div>
+
+    <canvas id="scratchCanvas" class="scratch-canvas" role="button" tabindex="0" aria-label="Scratch to reveal the wedding date. Press Enter to reveal." width="580" height="361"></canvas>
+  </div>
+</div>
+
+          <p id="scratchNote" class="scratch-note reveal">
+            Use your finger or cursor to uncover the moment.
+          </p>
+        </div>
+      </section>
+<div class="floral-divider" aria-hidden="true">
+  <img src="./assets/floral-divider.webp" alt="">
+</div>
+      <!-- Gallery -->
+      
+<div class="floral-divider" aria-hidden="true">
+  <img src="./assets/floral-divider.webp" alt="">
+</div>
+      <!-- Countdown -->
+      <section class="countdown-section section-pad">
+        <div class="section-shell countdown-shell">
+          <header class="section-heading reveal is-visible">
+            <span class="eyebrow">Until we say Qubool Hai</span>
+            <h2>Counting every heartbeat</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+
+          <div class="countdown reveal is-visible" aria-label="Wedding countdown">
+            <div><strong id="countdownDays">07</strong><span>days</span></div>
+            <div><strong id="countdownHours">04</strong><span>hours</span></div>
+            <div><strong id="countdownMinutes">13</strong><span>minutes</span></div>
+            <div><strong id="countdownSeconds">20</strong><span>seconds</span></div>
+          </div>
+        </div>
+      </section>
+<div class="floral-divider" aria-hidden="true">
+  <img src="./assets/floral-divider.webp" alt="">
+</div>
+<!-- Venue -->
+<section class="venue-section section-pad">
+  <div class="section-shell">
+    <div class="venue-card reveal is-visible">
+
+      <span class="eyebrow">The venue</span>
+
+      <div class="venue-divider" aria-hidden="true">
+        <span>✦</span>
+      </div>
+
+      <div class="venue-image-wrap">
+        <img src="./assets/venue.png" alt="Venue" class="venue-image" loading="lazy">
+      </div>
+
+      <h2 data-bind="venue.name">Shifa Convention Center</h2>
+
+      <p data-bind="venue.address">Perinthalmanna, Keralam</p>
+
+      <a id="mapLink" class="venue-map-button" target="_blank" rel="noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=Shifa+Convention+Center%2C+Perinthalmanna%2C+Kerala">
+        View on Google Maps
+      </a>
+
+    </div>
+  </div>
+</section>
+<div class="floral-divider" aria-hidden="true">
+  <img src="./assets/floral-divider.webp" alt="">
+</div>
+      <!-- Gifts -->
+      <section class="gifts-section section-pad">
+        <div class="gift-bloom" aria-hidden="true"><i></i><i></i><i></i></div>
+
+        <div class="gift-copy reveal is-visible">
+          <span class="eyebrow">With all our hearts</span>
+          <h2>Your presence is our present</h2>
+          <p><span data-bind="copy.gifts">Your love, blessings, and presence are the greatest gifts we could ever ask for.</span></p>
+        </div>
+      </section>
+
+      <!-- RSVP -->
+      <div class="floral-divider" aria-hidden="true">
+  <img src="./assets/floral-divider.webp" alt="">
+</div>
+
+      <!-- Closing -->
+      <footer class="closing-section">
+        <div class="closing-arch reveal is-visible">
+          <span class="ornament light" aria-hidden="true"><i></i></span>
+          <h2 data-bind="copy.closing">We can’t wait to celebrate with you.</h2>
+          <div id="closingNames" class="closing-names">Shibili <span>&amp;</span>  Suhana</div>
+          <small id="closingDetails">January 3, 2027 · Shifa Convention Center</small>
+        </div>
+      </footer>
+    </main>
+    
+
+
+  
+
+</body></html>
