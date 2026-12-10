@@ -568,7 +568,7 @@ main {
   text-decoration: none;
   width: fit-content;
   color: var(--ivory);
-  transform: translateY(-20px);
+  transform: translateY(-30px);
 }
 
 .scroll-cue span {
