@@ -564,10 +564,11 @@ main {
   display: flex;
   flex-direction: column;
   gap: 9px;
-  margin: 15px auto 0;
+  margin: 65px auto 0;
   text-decoration: none;
   width: fit-content;
   color: var(--ivory);
+  transform: translateY(-20px);
 }
 
 .scroll-cue span {
